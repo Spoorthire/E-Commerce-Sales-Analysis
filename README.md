@@ -86,9 +86,4 @@ Successfully developed an Excel-based E-Commerce Sales Analysis project using da
 
 Microsoft Excel | Data Cleaning | Data Analysis | Pivot Tables | Pivot Charts | Data Visualization | Business Analytics
 
-## Author
-
-**Spoorthi Reddy**
-
-Aspiring Data Analyst | AI & ML Graduate
 
